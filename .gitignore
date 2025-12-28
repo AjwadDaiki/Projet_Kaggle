@@ -1,0 +1,9 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+# On ignore les gros dossiers inutiles
+env/
+kaggle_cal/
+venv/
+# (Optionnel) Si tes données sont trop lourdes pour GitHub (>100Mo), ajoute :
+# data/
